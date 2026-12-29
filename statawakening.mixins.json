@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "com.statawakening.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "JumpMixin",
+    "FoodMixin",
+    "ResistMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

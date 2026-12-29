@@ -1,0 +1,18 @@
+{
+  "item.statawakening.stat_unlocker": "Stat Unlocker",
+  "screen.statawakening.title": "Stats",
+  "screen.statawakening.locked": "Use the Stat Unlocker first",
+  "message.statawakening.unlocked": "Stat leveling unlocked!",
+  "category.statawakening": "Stat Awakening",
+  "key.statawakening.menu": "Stat menu",
+  "stat.statawakening.strength": "Strength",
+  "stat.statawakening.jump": "Jump",
+  "stat.statawakening.food": "Food",
+  "stat.statawakening.speed": "Speed",
+  "stat.statawakening.resist": "Resistance",
+  "block.statawakening.castle_bricks": "Castle Bricks",
+  "block.statawakening.cracked_castle_bricks": "Cracked Castle Bricks",
+  "block.statawakening.castle_tiles": "Castle Tiles",
+  "block.statawakening.rune_lamp": "Rune Lamp",
+  "block.statawakening.roof_tiles": "Roof Tiles"
+}

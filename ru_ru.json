@@ -1,0 +1,18 @@
+{
+  "item.statawakening.stat_unlocker": "Улучшитель статистики",
+  "screen.statawakening.title": "Характеристики",
+  "screen.statawakening.locked": "Сначала используй Улучшитель статистики",
+  "message.statawakening.unlocked": "Прокачка открыта!",
+  "category.statawakening": "Пробуждение характеристик",
+  "key.statawakening.menu": "Меню характеристик",
+  "stat.statawakening.strength": "Сила",
+  "stat.statawakening.jump": "Прыжок",
+  "stat.statawakening.food": "Сытость",
+  "stat.statawakening.speed": "Скорость",
+  "stat.statawakening.resist": "Сопротивление",
+  "block.statawakening.castle_bricks": "Замковый кирпич",
+  "block.statawakening.cracked_castle_bricks": "Треснувший замковый кирпич",
+  "block.statawakening.castle_tiles": "Замковая плитка",
+  "block.statawakening.rune_lamp": "Рунный фонарь",
+  "block.statawakening.roof_tiles": "Черепица"
+}

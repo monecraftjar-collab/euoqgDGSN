@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "statawakening",
+  "version": "${version}",
+  "name": "Stat Awakening",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.statawakening.StatMod"
+    ],
+    "client": [
+      "com.statawakening.StatClient"
+    ]
+  },
+  "mixins": [
+    "statawakening.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
